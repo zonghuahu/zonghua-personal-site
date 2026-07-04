@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zonghua Hu | AI & Engineering</title>
+    <meta
+      name="description"
+      content="Zonghua Hu 的个人主页，聚焦人工智能、工程系统、强化学习与感知算法。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="pro">
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到顶部">ZH</a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="主导航">
+          <a href="#work">经历</a>
+          <a href="#projects">项目</a>
+          <a href="#skills">能力</a>
+          <a href="#contact">联系</a>
+        </nav>
+        <button
+          class="mode-toggle"
+          type="button"
+          role="switch"
+          aria-label="打开电竞模式页面"
+          aria-checked="false"
+          data-mode-toggle
+        >
+          <span class="mode-label mode-label-pro">Pro</span>
+          <span class="mode-label mode-label-game">Game</span>
+          <span class="mode-thumb" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI & Engineering Systems · TU/e</p>
+          <h1>胡宗华</h1>
+          <p class="hero-subtitle">
+            连接强化学习、计算机视觉与工程系统，<br />
+            构建可落地、可解释的智能方案。
+          </p>
+          <p class="hand-note">build with care</p>
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:huzonghua0518@gmail.com">联系我</a>
+            <a class="button secondary" href="#projects">查看项目</a>
+          </div>
+        </div>
+
+        <div class="portrait-wrap reveal">
+          <img
+            class="portrait"
+            src="assets/zonghua-hu.jpg"
+            alt="Zonghua Hu portrait"
+          />
+          <div class="portrait-note">
+            <span>Based in Eindhoven</span>
+            <strong>AI · RL · Perception</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section reveal">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>喜欢把复杂技术问题整理成清晰、可部署的结果。</h2>
+        </div>
+        <p>
+          我是 Eindhoven University of Technology 人工智能与工程系统硕士生，研究方向聚焦多目标强化学习、路径规划与调度。
+          过往经历横跨 TNO 自动驾驶感知算法、Sino-Dutch 双学位工程教育，以及光通信硬件研发。
+        </p>
+      </section>
+
+      <section id="work" class="section split">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>近期经历</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-side">
+              <div class="time">2025.02 - 2025.07</div>
+              <figure class="timeline-visual">
+                <img
+                  src="assets/autonomous-driving-perception.png"
+                  alt="Autonomous driving perception system visual"
+                />
+              </figure>
+            </div>
+            <div>
+              <h3>Autonomous Driving Perception Algorithm Intern</h3>
+              <p class="muted">TNO · Helmond, the Netherlands</p>
+              <p>
+                构建 Google Maps API 街景数据采集与 YOLO/Label Studio 半监督标注闭环，从 5,000 张人工高质量标注出发，迭代生成交通灯检测数据集。
+              </p>
+              <p>
+                对比 YOLO 系列与 DETR 架构，并引入 Flicker Rate 评估视频流中的时序稳定性。
+              </p>
+              <div class="report-actions">
+                <a class="text-button" href="assets/team-internship-report.pdf" target="_blank" rel="noreferrer">项目报告</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-side">
+              <div class="time">2021.09 - 2022.06</div>
+              <figure class="timeline-visual">
+                <img
+                  src="assets/optical-communication-hardware.png"
+                  alt="Optical communication hardware R&D visual"
+                />
+              </figure>
+            </div>
+            <div>
+              <h3>Optical Communication Hardware R&D Intern</h3>
+              <p class="muted">VTEC Lasers & Sensors · Eindhoven</p>
+              <p>
+                参与 APD 自由空间光通信接收机设计、PCB 修改与端到端硬件功能验证。
+              </p>
+              <div class="report-actions">
+                <a class="text-button" href="assets/optical-communication-report.pdf" target="_blank" rel="noreferrer">项目报告</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>项目精选</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <span>Graduation Project</span>
+            <h3>多目标强化学习用于路径规划与调度</h3>
+            <p>
+              面向 VRP/TSP 及其变体，基于 Attention Mechanism 构建强化学习框架，将单目标路径规划扩展为可权衡的多目标优化。
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>Algorithm Design</span>
+            <h3>WE-CA 权重自适应算法</h3>
+            <p>
+              提出受 NEAT-weight 启发的权重适配思路，使单一模型能根据等待时间、距离等目标偏好实时生成 Pareto 权衡解。
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>Course Project</span>
+            <h3>不平衡圆盘系统强化学习控制</h3>
+            <p>
+              设计 Q-learning 控制器，实现系统摆起与稳定控制，探索强化学习在动态控制问题中的应用。
+            </p>
+          </article>
+          <article class="project-card reveal">
+            <span>Robotics</span>
+            <h3>ROS 三维点云空间滤波</h3>
+            <p>
+              使用 Python 开发 ROS 节点，对 ZED Mini 采集的 3D 点云进行空间过滤，并在 RViz 中可视化。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>技术栈</h2>
+        </div>
+
+        <div class="skill-cloud reveal" aria-label="技能列表">
+          <span>Python</span>
+          <span>PyTorch</span>
+          <span>Reinforcement Learning</span>
+          <span>Multi-Objective Optimization</span>
+          <span>YOLO / DETR</span>
+          <span>SQL & Databases</span>
+          <span>Docker</span>
+          <span>Git / GitHub</span>
+          <span>MATLAB / Simulink</span>
+          <span>ROS</span>
+          <span>Claude Code</span>
+          <span>Cursor</span>
+        </div>
+      </section>
+
+      <section class="education section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2>教育背景</h2>
+        </div>
+
+        <div class="education-list">
+          <article class="education-item reveal">
+            <span>2023.09 - 2026.07</span>
+            <h3>MSc Artificial Intelligence & Engineering Systems</h3>
+            <p>Eindhoven University of Technology (TU/e)</p>
+          </article>
+          <article class="education-item reveal">
+            <span>2018.09 - 2022.06</span>
+            <h3>BSc Mechatronic Engineering</h3>
+            <p>Shanghai Maritime University & HZ University of Applied Sciences · Sino-Dutch dual degree</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer section reveal">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>期待与你交流。</h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:huzonghua0518@gmail.com">huzonghua0518@gmail.com</a>
+        <a href="https://www.linkedin.com/in/zonghua-hu-67832b228/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="tel:+310645242629">+31 0645242629</a>
+        <span>Eindhoven, the Netherlands</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

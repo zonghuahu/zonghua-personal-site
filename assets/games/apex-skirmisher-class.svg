@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-label="Skirmisher Class">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#090714"/>
+      <stop offset=".5" stop-color="#1a0f32"/>
+      <stop offset="1" stop-color="#070711"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#8e4dff"/>
+      <stop offset=".56" stop-color="#f4efff"/>
+      <stop offset="1" stop-color="#b04dff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="760" height="190" fill="transparent"/>
+  <path d="M92 48h594l44 48-44 48H92L48 96z" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M116 64h544l29 32-29 32H116L87 96z" fill="none" stroke="#ffffff" stroke-opacity=".24"/>
+  <path d="M82 96h72" stroke="#9b62ff" stroke-width="5" filter="url(#glow)"/>
+  <path d="M608 96h72" stroke="#9b62ff" stroke-width="5" filter="url(#glow)"/>
+  <g transform="translate(104 58)" filter="url(#glow)">
+    <path d="M38 0 76 20v48L38 88 0 68V20z" fill="#130923" stroke="#9b62ff" stroke-width="3"/>
+    <path d="M18 45 57 18 43 45h17L20 72l15-27z" fill="#f4efff"/>
+  </g>
+  <text x="204" y="115" fill="#f4efff" font-size="50" font-family="Impact, Haettenschweiler, Arial Black, sans-serif" letter-spacing="4">SKIRMISHER CLASS</text>
+</svg>

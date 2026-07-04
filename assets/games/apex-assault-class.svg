@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-label="Assault Class">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#120709"/>
+      <stop offset=".5" stop-color="#2a1114"/>
+      <stop offset="1" stop-color="#08070c"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff3b2f"/>
+      <stop offset=".55" stop-color="#f3ece8"/>
+      <stop offset="1" stop-color="#d71f28"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="760" height="190" fill="transparent"/>
+  <path d="M92 48h594l44 48-44 48H92L48 96z" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M116 64h544l29 32-29 32H116L87 96z" fill="none" stroke="#ffffff" stroke-opacity=".24"/>
+  <path d="M82 96h72" stroke="#ff342d" stroke-width="5" filter="url(#glow)"/>
+  <path d="M608 96h72" stroke="#ff342d" stroke-width="5" filter="url(#glow)"/>
+  <g transform="translate(104 58)" filter="url(#glow)">
+    <path d="M38 0 76 20v48L38 88 0 68V20z" fill="#1d0a0c" stroke="#ff3b2f" stroke-width="3"/>
+    <path d="M24 25h9v40h-9zM36 20h9v45h-9zM48 25h9v40h-9z" fill="#f4efea"/>
+  </g>
+  <text x="204" y="115" fill="#f4efea" font-size="54" font-family="Impact, Haettenschweiler, Arial Black, sans-serif" letter-spacing="5">ASSAULT CLASS</text>
+</svg>

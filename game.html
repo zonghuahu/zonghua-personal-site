@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zonghua Hu | Game Mode</title>
+    <meta
+      name="description"
+      content="Zonghua Hu esports profile featuring League of Legends and Apex Legends ranked highlights."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="game" class="game-page">
+    <header class="site-header game-header">
+      <a class="brand" href="index.html" aria-label="Back to professional homepage">ZH</a>
+      <div class="header-actions">
+        <nav class="nav game-nav" aria-label="Game navigation">
+          <a href="#league-profile">League</a>
+          <a href="#apex-profile">Apex</a>
+          <a href="#stats-overview">Stats</a>
+        </nav>
+        <button
+          class="mode-toggle"
+          type="button"
+          role="switch"
+          aria-label="Back to professional mode"
+          aria-checked="true"
+          data-mode-toggle
+        >
+          <span class="mode-label mode-label-pro">Pro</span>
+          <span class="mode-label mode-label-game">Game</span>
+          <span class="mode-thumb" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="game-hero section">
+        <div class="game-hero-copy reveal">
+          <p class="game-kicker">KVE PXM / Competitive Profile</p>
+          <h1>PRECISION<br />UNDER<br />PRESSURE</h1>
+          <p>
+            Ranked discipline across two competitive ecosystems: League of Legends and Apex Legends.
+          </p>
+          <div class="hero-rank-strip" aria-label="Rank summary">
+            <span>League / Master</span>
+            <span>Apex / Diamond</span>
+            <span>EUW Server</span>
+          </div>
+          <div class="game-hero-actions">
+            <a class="game-primary-link" href="https://op.gg/zh-cn/lol/summoners/euw/kvepxm-0319" target="_blank" rel="noreferrer">
+              View OP.GG →
+            </a>
+            <a class="game-secondary-link" href="#league-profile">Enter Profile</a>
+          </div>
+        </div>
+        <figure class="game-hero-art reveal">
+          <img src="assets/games/lol-euw-master.png" alt="League of Legends artwork featuring Aphelios and PROJECT Ashe" />
+          <figcaption class="hero-art-caption">
+            <span>Aphelios / PROJECT Ashe</span>
+            <span>Master Queue</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="league-profile" class="section game-section-block league-profile">
+        <div class="game-section-heading">
+          <p class="game-kicker">League of Legends</p>
+          <h2>EUW Master.</h2>
+        </div>
+        <div data-lol-feature></div>
+      </section>
+
+      <section id="apex-profile" class="section game-section-block apex-profile">
+        <div class="game-section-heading">
+          <p class="game-kicker">Apex Legends</p>
+          <h2>Go-to picks.</h2>
+        </div>
+        <div class="apex-showcase" data-apex-grid></div>
+      </section>
+
+      <section id="stats-overview" class="section game-section-block">
+        <div class="game-section-heading">
+          <p class="game-kicker">Stats Overview</p>
+          <h2>Signals, not clutter.</h2>
+        </div>
+        <div class="stats-overview-grid" data-stats-overview></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
